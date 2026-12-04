@@ -136,8 +136,7 @@ def data_preparation():
     print("Number of Transactions:", len(transactions_list))
 
 
-    
-
+    # Transaction Analysis
     transaction_sizes = [
         len(transaction)
         for transaction in transactions_list
@@ -155,28 +154,21 @@ def data_preparation():
     print(pd.Series(transaction_sizes).describe())
 
 
-    # ==========================================
+    
     # Most Liked Movies
-    # ==========================================
-
     movie_counts = Counter(
         movie
         for transaction in transactions_list
         for movie in transaction
     )
-
-    print("\nTop 10 Most Liked Movies:")
-
+    print("Top 10 Most Liked Movies:")
     for movie, count in movie_counts.most_common(10):
         print(movie, ":", count)
 
 
-    # ==========================================
+    
     # Save Transactions as JSON
-    # ==========================================
-
     os.makedirs("results", exist_ok=True)
-
     with open(
         "results/transactions.json",
         "w",
@@ -187,15 +179,9 @@ def data_preparation():
             file,
             ensure_ascii=False,
             indent=4
-        )
-
-    print("\nTransactions saved successfully!")
-    print("File location: results/transactions.json")
-
-
-    # ==========================================
+        )    
     # Data Visualization (EDA)
-    # ==========================================
+    
 
     # Create folder for visualizations
     os.makedirs("results/visualizations", exist_ok=True)
@@ -203,29 +189,24 @@ def data_preparation():
     VISUALS_PATH = "results/visualizations/"
 
 
-    # ------------------------------------------
+    
     # 1. Rating Distribution
-    # ------------------------------------------
-
+    
     rating_counts = sampled_df["rating"].value_counts().sort_index()
-
     plt.figure(figsize=(8, 5))
     plt.bar(rating_counts.index, rating_counts.values)
-
     plt.title("Rating Distribution")
     plt.xlabel("Rating")
     plt.ylabel("Number of Ratings")
     plt.xticks([1, 2, 3, 4, 5])
-
     plt.tight_layout()
     plt.savefig(VISUALS_PATH + "rating_distribution.png")
     plt.close()
 
 
-    # ------------------------------------------
+    
     # 2. Top 10 Most Rated Movies
-    # ------------------------------------------
-
+    
     top_rated = (
         sampled_df["title"]
         .value_counts()
@@ -235,59 +216,48 @@ def data_preparation():
 
     plt.figure(figsize=(10, 6))
     plt.barh(top_rated.index, top_rated.values)
-
     plt.title("Top 10 Most Rated Movies")
     plt.xlabel("Number of Ratings")
     plt.ylabel("Movie")
-
     plt.tight_layout()
     plt.savefig(VISUALS_PATH + "top_10_most_rated_movies.png")
     plt.close()
 
 
-    # ------------------------------------------
+    
     # 3. Top 10 Most Liked Movies
-    # ------------------------------------------
-
+   
     top_liked = (
         liked_movies["title"]
         .value_counts()
         .head(10)
         .sort_values()
     )
-
     plt.figure(figsize=(10, 6))
     plt.barh(top_liked.index, top_liked.values)
-
     plt.title("Top 10 Most Liked Movies (Rating >= 4)")
     plt.xlabel("Number of Likes")
     plt.ylabel("Movie")
-
     plt.tight_layout()
     plt.savefig(VISUALS_PATH + "top_10_most_liked_movies.png")
     plt.close()
 
 
-    # ------------------------------------------
+    
     # 4. Transaction Size Distribution
-    # ------------------------------------------
-
     plt.figure(figsize=(8, 5))
     plt.hist(transaction_sizes, bins=20, edgecolor="black")
-
     plt.title("Transaction Size Distribution")
     plt.xlabel("Number of Liked Movies per User")
     plt.ylabel("Number of Users")
-
     plt.tight_layout()
     plt.savefig(VISUALS_PATH + "transaction_size_distribution.png")
     plt.close()
 
 
-    # ------------------------------------------
+    
     # 5. Genre Distribution Among Liked Movies
-    # ------------------------------------------
-
+    
     genre_columns = [
         "Action", "Adventure", "Animation", "Children",
         "Comedy", "Crime", "Documentary", "Drama",
@@ -295,31 +265,20 @@ def data_preparation():
         "Mystery", "Romance", "Sci-Fi", "Thriller",
         "War", "Western"
     ]
-
     genre_counts = liked_movies[genre_columns].sum().sort_values()
-
     plt.figure(figsize=(10, 7))
     plt.barh(genre_counts.index, genre_counts.values)
-
     plt.title("Genre Distribution Among Liked Movies")
     plt.xlabel("Number of Liked Ratings")
     plt.ylabel("Genre")
-
     plt.tight_layout()
     plt.savefig(VISUALS_PATH + "genre_distribution.png")
     plt.close()
 
-
-    print("\nAll visualizations saved successfully!")
-    print("Visualization folder:", VISUALS_PATH)
-
-    # Return data for the next project stages
     return sampled_df, transactions_list, transactions_data
 
 
-# ==========================================
-# Run Directly (For Testing)
-# ==========================================
+
 
 if __name__ == "__main__":
     data_preparation()
