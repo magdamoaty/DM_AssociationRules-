@@ -1,8 +1,3 @@
-"""
-معلومه يعني)الداتا سيت كانت كبيره ف انا خدت منها سامبل 30 الف رو بس واشتغلت عليهم )
-"""
-
-
 import pandas as pd
 import json
 import os
@@ -55,13 +50,6 @@ def data_preparation():
 
     df = df.drop_duplicates()
 
-    
-
-
-   
-
-
-    
     #  Check Missing Values
     
 
