@@ -74,9 +74,9 @@ def data_preparation():
 
     
 
-    # Select 30,000 records as a sample
+    # Select 50,000 records as a sample
     sampled_df = df.sample(
-        n=30000,
+        n=50000,
         random_state=50 #to ensure reproducibility
     )
 
