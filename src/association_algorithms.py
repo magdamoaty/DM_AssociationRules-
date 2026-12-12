@@ -1,43 +1,21 @@
-"""
-Apriori, FP-Growth and rule generation, written from scratch
-(no mlxtend or any other association-rule library).
-
-Every function takes `transactions`: a list of baskets, where a basket is
-a list of movie titles. Frequent itemsets come back as a dict:
-
-    {("Fargo (1996)",): 0.136, ("Contact (1997)", "Fargo (1996)"): 0.05, ...}
-
-Keys are tuples of items sorted alphabetically, values are the support
-(fraction of transactions that contain the itemset).
-"""
+```python
 import math
 from collections import defaultdict
 from itertools import combinations
 
 
 def _min_count(min_support, n_transactions):
-    """Smallest count c with c / n >= min_support (the tiny offset avoids
-    float errors like 10.000000001 being rounded up to 11)."""
     return max(math.ceil(min_support * n_transactions - 1e-9), 1)
 
 
-# --------------------------------------------------------------------------
-# Apriori
-# --------------------------------------------------------------------------
 def _generate_candidates(prev_frequent, k):
-    """Join step + prune step.
-
-    Two (k-1)-itemsets that share their first k-2 items are joined into a
-    k-itemset. The candidate is kept only if every one of its (k-1)-subsets
-    was frequent (the Apriori property).
-    """
     prev_set = set(prev_frequent)
     candidates = []
     for i in range(len(prev_frequent)):
         for j in range(i + 1, len(prev_frequent)):
             a, b = prev_frequent[i], prev_frequent[j]
             if a[:k - 2] != b[:k - 2]:
-                break  # list is sorted, so no later b can match either
+                break
             candidate = a + (b[-1],)
             if all(sub in prev_set for sub in combinations(candidate, k - 1)):
                 candidates.append(candidate)
@@ -49,7 +27,6 @@ def apriori(transactions, min_support, max_len=None):
     min_count = _min_count(min_support, n)
     baskets = [set(t) for t in transactions]
 
-    # Pass 1: frequent single items
     item_counts = defaultdict(int)
     for basket in baskets:
         for item in basket:
@@ -66,8 +43,6 @@ def apriori(transactions, min_support, max_len=None):
         candidate_set = set(candidates)
         candidate_items = {item for c in candidates for item in c}
 
-        # Count each candidate by looking at the k-combinations inside each
-        # basket (only items that appear in some candidate are considered).
         counts = defaultdict(int)
         for basket in baskets:
             items = sorted(i for i in basket if i in candidate_items)
@@ -85,9 +60,6 @@ def apriori(transactions, min_support, max_len=None):
     return {itemset: c / n for itemset, c in all_counts.items()}
 
 
-# --------------------------------------------------------------------------
-# FP-Growth
-# --------------------------------------------------------------------------
 class _Node:
     __slots__ = ("item", "count", "parent", "children")
 
@@ -99,8 +71,6 @@ class _Node:
 
 
 def _build_tree(weighted_paths):
-    """Insert every (path, count) into an FP-tree.
-    Returns the header table: item -> list of nodes holding that item."""
     root = _Node(None, None)
     header = defaultdict(list)
     for path, count in weighted_paths:
@@ -127,7 +97,6 @@ def _mine(weighted_paths, suffix, min_count, max_len, found):
         if max_len is not None and len(pattern) >= max_len:
             continue
 
-        # Conditional pattern base: the path above each node of this item
         base = []
         for node in nodes:
             prefix = []
@@ -141,7 +110,6 @@ def _mine(weighted_paths, suffix, min_count, max_len, found):
         if not base:
             continue
 
-        # Throw away items that are not frequent inside this base
         local = defaultdict(int)
         for path, count in base:
             for i in path:
@@ -163,7 +131,6 @@ def fpgrowth(transactions, min_support, max_len=None):
             item_counts[item] += 1
     frequent = {i: c for i, c in item_counts.items() if c >= min_count}
 
-    # Most frequent items first, so shared prefixes are merged in the tree
     rank = {item: r for r, (item, _) in enumerate(
         sorted(frequent.items(), key=lambda x: (-x[1], x[0])))}
 
@@ -178,19 +145,7 @@ def fpgrowth(transactions, min_support, max_len=None):
     return {tuple(sorted(p)): c / n for p, c in found.items()}
 
 
-# --------------------------------------------------------------------------
-# Rule generation
-# --------------------------------------------------------------------------
 def generate_rules(supports, min_confidence):
-    """Build every rule A -> C from the frequent itemsets.
-
-        support(A -> C)    = support(A u C)
-        confidence(A -> C) = support(A u C) / support(A)
-        lift(A -> C)       = confidence / support(C)
-
-    Because every subset of a frequent itemset is frequent too, the supports
-    of A and C are always already in `supports`.
-    """
     rules = []
     for itemset, support in supports.items():
         if len(itemset) < 2:
