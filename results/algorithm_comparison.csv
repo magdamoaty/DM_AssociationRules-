@@ -1,0 +1,9 @@
+algorithm,min_support,frequent_itemsets,time_sec
+Apriori,0.2,90,0.042
+FP-Growth,0.2,90,0.039
+Apriori,0.15,378,0.133
+FP-Growth,0.15,378,0.095
+Apriori,0.1,2786,0.644
+FP-Growth,0.1,2786,0.353
+Apriori,0.07,14388,2.276
+FP-Growth,0.07,14388,1.252
