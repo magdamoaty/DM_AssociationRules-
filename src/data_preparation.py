@@ -74,30 +74,27 @@ def data_preparation():
 
     
 
-    # Select 50,000 records as a sample
-    sampled_df = df.sample(
-        n=100000,
-        random_state=50 #to ensure reproducibility
-    )
+    # Use the entire dataset
+    df = df.copy()
 
-    # Save the prepared dataset
+# Save the prepared dataset
     os.makedirs("dataset", exist_ok=True)
 
-    sampled_df.to_csv(
-        "dataset/cleaned_movies.csv",
-        index=False
-    )
+    df.to_csv(
+    "dataset/cleaned_movies.csv",
+    index=False
+   )
 
     
     # Transaction Generation
     # Remove rows that do not represent a real movie
-    sampled_df = sampled_df[
-        sampled_df["title"] != "unknown"
-    ].copy()
+    real_movies = df[
+             df["title"] != "unknown"
+         ].copy()
 
     # Select movies rated 4 or 5
-    liked_movies = sampled_df[
-        sampled_df["rating"] >= 4
+    liked_movies = real_movies[
+    real_movies["rating"] >= 4
     ]
 
     # Group liked movies by user
@@ -180,7 +177,7 @@ def data_preparation():
     
     # 1. Rating Distribution
     
-    rating_counts = sampled_df["rating"].value_counts().sort_index()
+    rating_counts = df["rating"].value_counts().sort_index()
     plt.figure(figsize=(8, 5))
     plt.bar(rating_counts.index, rating_counts.values)
     plt.title("Rating Distribution")
@@ -196,7 +193,7 @@ def data_preparation():
     # 2. Top 10 Most Rated Movies
     
     top_rated = (
-        sampled_df["title"]
+        df["title"]
         .value_counts()
         .head(10)
         .sort_values()
@@ -263,7 +260,7 @@ def data_preparation():
     plt.savefig(VISUALS_PATH + "genre_distribution.png")
     plt.close()
 
-    return sampled_df, transactions_list, transactions_data
+    return df, transactions_list, transactions_data
 
 
 
