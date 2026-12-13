@@ -1,0 +1,41 @@
+category,rank,antecedents,consequents,itemsets,support,confidence,lift
+Top rules by lift,1,Raiders of the Lost Ark (1981) | Terminator 2: Judgment Day (1991),"Terminator, The (1984)",,0.1561,0.8033,3.487
+Top rules by lift,2,"Raiders of the Lost Ark (1981) | Terminator, The (1984)",Terminator 2: Judgment Day (1991),,0.1561,0.7696,3.2079
+Top rules by lift,3,Terminator 2: Judgment Day (1991),"Terminator, The (1984)",,0.1709,0.7124,3.0925
+Top rules by lift,4,"Terminator, The (1984)",Terminator 2: Judgment Day (1991),,0.1709,0.7419,3.0925
+Top rules by lift,5,Aliens (1986),Alien (1979),,0.1614,0.7238,3.0575
+Top rules by lift,6,Alien (1979),Aliens (1986),,0.1614,0.6816,3.0575
+Top rules by lift,7,"Princess Bride, The (1987) | Return of the Jedi (1983)","Empire Strikes Back, The (1980)",,0.1518,0.8773,2.8205
+Top rules by lift,8,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983),"Empire Strikes Back, The (1980)",,0.1582,0.8765,2.8179
+Top rules by lift,9,Alien (1979),Blade Runner (1982),,0.155,0.6547,2.8161
+Top rules by lift,10,Blade Runner (1982),Alien (1979),,0.155,0.6667,2.8161
+Top rules by confidence,1,Alien (1979) | Return of the Jedi (1983),Star Wars (1977),,0.1507,0.993,1.8671
+Top rules by confidence,2,"Princess Bride, The (1987) | Return of the Jedi (1983)",Star Wars (1977),,0.1699,0.9816,1.8456
+Top rules by confidence,3,Return of the Jedi (1983) | Terminator 2: Judgment Day (1991),Star Wars (1977),,0.1529,0.9796,1.8419
+Top rules by confidence,4,"Empire Strikes Back, The (1980) | Forrest Gump (1994)",Star Wars (1977),,0.1518,0.9795,1.8416
+Top rules by confidence,5,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989)",Star Wars (1977),,0.1826,0.9773,1.8375
+Top rules by confidence,6,"Empire Strikes Back, The (1980) | Fugitive, The (1993)",Star Wars (1977),,0.1773,0.9766,1.8363
+Top rules by confidence,7,"Empire Strikes Back, The (1980) | Return of the Jedi (1983)",Star Wars (1977),,0.2335,0.9735,1.8303
+Top rules by confidence,8,"Empire Strikes Back, The (1980) | Princess Bride, The (1987)",Star Wars (1977),,0.1773,0.9709,1.8256
+Top rules by confidence,9,Pulp Fiction (1994) | Return of the Jedi (1983),Star Wars (1977),,0.1603,0.9679,1.82
+Top rules by confidence,10,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983),Star Wars (1977),,0.1741,0.9647,1.8139
+Top rules by support,1,Star Wars (1977),Return of the Jedi (1983),,0.3705,0.6966,1.7314
+Top rules by support,2,Return of the Jedi (1983),Star Wars (1977),,0.3705,0.9208,1.7314
+Top rules by support,3,Raiders of the Lost Ark (1981),Star Wars (1977),,0.311,0.842,1.5831
+Top rules by support,4,"Empire Strikes Back, The (1980)",Star Wars (1977),,0.2909,0.9352,1.7583
+Top rules by support,5,"Empire Strikes Back, The (1980)",Raiders of the Lost Ark (1981),,0.2548,0.8191,2.2173
+Top rules by support,6,Raiders of the Lost Ark (1981),"Empire Strikes Back, The (1980)",,0.2548,0.6897,2.2173
+Top rules by support,7,"Silence of the Lambs, The (1991)",Raiders of the Lost Ark (1981),,0.2452,0.6715,1.8177
+Top rules by support,8,Raiders of the Lost Ark (1981),"Silence of the Lambs, The (1991)",,0.2452,0.6638,1.8177
+Top rules by support,9,Raiders of the Lost Ark (1981),Return of the Jedi (1983),,0.2452,0.6638,1.6498
+Top rules by support,10,Return of the Jedi (1983),Raiders of the Lost Ark (1981),,0.2452,0.6095,1.6498
+Top frequent pairs,1,,,Return of the Jedi (1983) | Star Wars (1977),0.3705,,
+Top frequent pairs,2,,,Raiders of the Lost Ark (1981) | Star Wars (1977),0.311,,
+Top frequent pairs,3,,,"Empire Strikes Back, The (1980) | Star Wars (1977)",0.2909,,
+Top frequent pairs,4,,,Fargo (1996) | Star Wars (1977),0.2834,,
+Top frequent pairs,5,,,"Godfather, The (1972) | Star Wars (1977)",0.2824,,
+Top frequent pairs,6,,,"Silence of the Lambs, The (1991) | Star Wars (1977)",0.2718,,
+Top frequent pairs,7,,,Star Wars (1977) | Toy Story (1995),0.2622,,
+Top frequent pairs,8,,,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",0.2548,,
+Top frequent pairs,9,,,"Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",0.2452,,
+Top frequent pairs,10,,,Raiders of the Lost Ark (1981) | Return of the Jedi (1983),0.2452,,
