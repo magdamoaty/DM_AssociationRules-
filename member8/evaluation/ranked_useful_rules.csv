@@ -1,0 +1,112 @@
+rule,support,confidence,lift
+"Raiders of the Lost Ark (1981) + Terminator 2: Judgment Day (1991)  ->  Terminator, The (1984)",0.156,0.803,3.487
+"Raiders of the Lost Ark (1981) + Terminator, The (1984)  ->  Terminator 2: Judgment Day (1991)",0.156,0.77,3.208
+"Terminator 2: Judgment Day (1991)  ->  Terminator, The (1984)",0.171,0.712,3.092
+"Terminator, The (1984)  ->  Terminator 2: Judgment Day (1991)",0.171,0.742,3.092
+Aliens (1986)  ->  Alien (1979),0.161,0.724,3.058
+"Princess Bride, The (1987) + Return of the Jedi (1983)  ->  Empire Strikes Back, The (1980)",0.152,0.877,2.821
+"Indiana Jones and the Last Crusade (1989) + Return of the Jedi (1983)  ->  Empire Strikes Back, The (1980)",0.158,0.876,2.818
+"Indiana Jones and the Last Crusade (1989) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.183,0.843,2.711
+"Star Wars (1977) + Terminator, The (1984)  ->  Empire Strikes Back, The (1980)",0.161,0.84,2.7
+"Back to the Future (1985) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.172,0.839,2.699
+"Star Wars (1977) + Terminator 2: Judgment Day (1991)  ->  Empire Strikes Back, The (1980)",0.168,0.832,2.674
+"Back to the Future (1985) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.167,0.831,2.671
+"Raiders of the Lost Ark (1981) + Return of the Jedi (1983)  ->  Empire Strikes Back, The (1980)",0.203,0.827,2.658
+"Indiana Jones and the Last Crusade (1989) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.172,0.827,2.657
+"Return of the Jedi (1983) + Silence of the Lambs, The (1991)  ->  Empire Strikes Back, The (1980)",0.167,0.826,2.657
+"Princess Bride, The (1987) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.165,0.82,2.637
+"Braveheart (1995) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.161,0.817,2.627
+"Raiders of the Lost Ark (1981) + Terminator 2: Judgment Day (1991)  ->  Empire Strikes Back, The (1980)",0.157,0.809,2.6
+"Empire Strikes Back, The (1980) + Terminator, The (1984)  ->  Raiders of the Lost Ark (1981)",0.162,0.956,2.588
+"Raiders of the Lost Ark (1981) + Terminator, The (1984)  ->  Empire Strikes Back, The (1980)",0.162,0.801,2.575
+"Princess Bride, The (1987) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.177,0.799,2.569
+"Forrest Gump (1994) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.152,0.799,2.568
+"Monty Python and the Holy Grail (1974) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.152,0.794,2.554
+"Star Wars (1977) + Terminator, The (1984)  ->  Raiders of the Lost Ark (1981)",0.18,0.939,2.542
+"Blade Runner (1982) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.154,0.788,2.534
+"Back to the Future (1985) + Empire Strikes Back, The (1980)  ->  Raiders of the Lost Ark (1981)",0.167,0.935,2.53
+"Raiders of the Lost Ark (1981) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.243,0.782,2.513
+"Silence of the Lambs, The (1991) + Terminator, The (1984)  ->  Raiders of the Lost Ark (1981)",0.152,0.923,2.497
+"Fugitive, The (1993) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.177,0.777,2.497
+"Monty Python and the Holy Grail (1974) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.161,0.776,2.493
+"Empire Strikes Back, The (1980) + Indiana Jones and the Last Crusade (1989)  ->  Raiders of the Lost Ark (1981)",0.172,0.92,2.492
+"Alien (1979) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.157,0.775,2.491
+"Braveheart (1995) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.152,0.769,2.472
+"Terminator 2: Judgment Day (1991) + Terminator, The (1984)  ->  Raiders of the Lost Ark (1981)",0.156,0.913,2.472
+"Shawshank Redemption, The (1994) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.154,0.767,2.467
+Braveheart (1995) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.179,0.909,2.459
+"Empire Strikes Back, The (1980) + Terminator 2: Judgment Day (1991)  ->  Raiders of the Lost Ark (1981)",0.157,0.902,2.443
+"Empire Strikes Back, The (1980) + Princess Bride, The (1987)  ->  Raiders of the Lost Ark (1981)",0.165,0.901,2.439
+"Empire Strikes Back, The (1980) + Fugitive, The (1993)  ->  Raiders of the Lost Ark (1981)",0.163,0.901,2.438
+"Braveheart (1995) + Empire Strikes Back, The (1980)  ->  Raiders of the Lost Ark (1981)",0.152,0.899,2.435
+"Empire Strikes Back, The (1980) + Monty Python and the Holy Grail (1974)  ->  Raiders of the Lost Ark (1981)",0.152,0.894,2.419
+"Indiana Jones and the Last Crusade (1989)  ->  Empire Strikes Back, The (1980)",0.187,0.749,2.408
+"Fugitive, The (1993) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.163,0.748,2.403
+"Pulp Fiction (1994) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.172,0.747,2.4
+Forrest Gump (1994) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.168,0.883,2.389
+"Terminator, The (1984)  ->  Raiders of the Lost Ark (1981)",0.203,0.88,2.383
+"Empire Strikes Back, The (1980) + Pulp Fiction (1994)  ->  Raiders of the Lost Ark (1981)",0.158,0.876,2.373
+"Terminator, The (1984)  ->  Empire Strikes Back, The (1980)",0.17,0.737,2.371
+"Pulp Fiction (1994) + Raiders of the Lost Ark (1981)  ->  Empire Strikes Back, The (1980)",0.158,0.734,2.36
+"Princess Bride, The (1987) + Return of the Jedi (1983)  ->  Raiders of the Lost Ark (1981)",0.151,0.871,2.358
+Indiana Jones and the Last Crusade (1989) + Return of the Jedi (1983)  ->  Raiders of the Lost Ark (1981),0.157,0.871,2.357
+Back to the Future (1985) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.178,0.87,2.356
+Star Wars (1977) + Terminator 2: Judgment Day (1991)  ->  Raiders of the Lost Ark (1981),0.175,0.868,2.351
+"Fugitive, The (1993) + Return of the Jedi (1983)  ->  Raiders of the Lost Ark (1981)",0.154,0.868,2.35
+"Godfather: Part II, The (1974)  ->  Godfather, The (1972)",0.155,0.874,2.346
+Aliens (1986) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.16,0.863,2.336
+Indiana Jones and the Last Crusade (1989) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.187,0.863,2.335
+"Usual Suspects, The (1995)  ->  Pulp Fiction (1994)",0.179,0.728,2.334
+"Terminator 2: Judgment Day (1991)  ->  Empire Strikes Back, The (1980)",0.174,0.726,2.333
+"Raiders of the Lost Ark (1981) + Silence of the Lambs, The (1991)  ->  Empire Strikes Back, The (1980)",0.177,0.723,2.324
+"Silence of the Lambs, The (1991) + Star Wars (1977)  ->  Empire Strikes Back, The (1980)",0.196,0.723,2.323
+Die Hard (1988)  ->  Raiders of the Lost Ark (1981),0.152,0.856,2.318
+"Fugitive, The (1993) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981)",0.195,0.856,2.317
+"Back to the Future (1985)  ->  Empire Strikes Back, The (1980)",0.178,0.715,2.298
+"Princess Bride, The (1987) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981)",0.188,0.847,2.292
+"Empire Strikes Back, The (1980) + Return of the Jedi (1983)  ->  Raiders of the Lost Ark (1981)",0.203,0.845,2.288
+"Empire Strikes Back, The (1980) + Silence of the Lambs, The (1991)  ->  Raiders of the Lost Ark (1981)",0.177,0.843,2.283
+"Aliens (1986)  ->  Empire Strikes Back, The (1980)",0.157,0.705,2.266
+Blade Runner (1982) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.163,0.837,2.266
+Monty Python and the Holy Grail (1974) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.174,0.837,2.265
+"Empire Strikes Back, The (1980) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981)",0.243,0.836,2.262
+Indiana Jones and the Last Crusade (1989)  ->  Raiders of the Lost Ark (1981),0.208,0.834,2.258
+"Return of the Jedi (1983) + Silence of the Lambs, The (1991)  ->  Raiders of the Lost Ark (1981)",0.168,0.832,2.251
+"Empire Strikes Back, The (1980)  ->  Raiders of the Lost Ark (1981)",0.255,0.819,2.217
+Alien (1979) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.166,0.817,2.211
+Pulp Fiction (1994) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.187,0.811,2.195
+Terminator 2: Judgment Day (1991)  ->  Raiders of the Lost Ark (1981),0.194,0.81,2.192
+Back to the Future (1985)  ->  Raiders of the Lost Ark (1981),0.201,0.804,2.177
+"Jaws (1975)  ->  Silence of the Lambs, The (1991)",0.155,0.793,2.173
+Braveheart (1995)  ->  Raiders of the Lost Ark (1981),0.197,0.802,2.17
+"Fugitive, The (1993) + Silence of the Lambs, The (1991)  ->  Raiders of the Lost Ark (1981)",0.157,0.8,2.166
+"Shawshank Redemption, The (1994) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981)",0.16,0.799,2.163
+Aliens (1986)  ->  Raiders of the Lost Ark (1981),0.177,0.795,2.153
+"Shawshank Redemption, The (1994) + Star Wars (1977)  ->  Silence of the Lambs, The (1991)",0.157,0.783,2.144
+"Alien (1979) + Star Wars (1977)  ->  Silence of the Lambs, The (1991)",0.158,0.78,2.136
+Forrest Gump (1994)  ->  Raiders of the Lost Ark (1981),0.188,0.787,2.129
+"Aliens (1986)  ->  Silence of the Lambs, The (1991)",0.173,0.776,2.125
+"Silence of the Lambs, The (1991) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981)",0.213,0.785,2.125
+"Psycho (1960)  ->  Silence of the Lambs, The (1991)",0.152,0.773,2.117
+Blade Runner (1982)  ->  Raiders of the Lost Ark (1981),0.182,0.781,2.114
+"Fugitive, The (1993)  ->  Raiders of the Lost Ark (1981)",0.219,0.78,2.112
+Dead Poets Society (1989)  ->  Raiders of the Lost Ark (1981),0.153,0.778,2.107
+"Empire Strikes Back, The (1980) + Indiana Jones and the Last Crusade (1989)  ->  Return of the Jedi (1983)",0.158,0.847,2.104
+Apollo 13 (1995)  ->  Raiders of the Lost Ark (1981),0.165,0.775,2.098
+Jaws (1975)  ->  Raiders of the Lost Ark (1981),0.151,0.772,2.089
+"Alien (1979)  ->  Silence of the Lambs, The (1991)",0.18,0.762,2.088
+E.T. the Extra-Terrestrial (1982)  ->  Raiders of the Lost Ark (1981),0.162,0.769,2.081
+"Pulp Fiction (1994) + Raiders of the Lost Ark (1981)  ->  Silence of the Lambs, The (1991)",0.163,0.759,2.077
+"Empire Strikes Back, The (1980) + Princess Bride, The (1987)  ->  Return of the Jedi (1983)",0.152,0.831,2.066
+"Rock, The (1996) + Star Wars (1977)  ->  Return of the Jedi (1983)",0.151,0.83,2.064
+"Princess Bride, The (1987)  ->  Raiders of the Lost Ark (1981)",0.201,0.762,2.063
+Star Trek: First Contact (1996) + Star Wars (1977)  ->  Return of the Jedi (1983),0.155,0.83,2.062
+Schindler's List (1993) + Star Wars (1977)  ->  Raiders of the Lost Ark (1981),0.154,0.759,2.055
+"Usual Suspects, The (1995)  ->  Silence of the Lambs, The (1991)",0.185,0.75,2.054
+"Raiders of the Lost Ark (1981) + Terminator, The (1984)  ->  Silence of the Lambs, The (1991)",0.152,0.749,2.05
+Independence Day (ID4) (1996) + Star Wars (1977)  ->  Return of the Jedi (1983),0.153,0.823,2.045
+Alien (1979)  ->  Raiders of the Lost Ark (1981),0.177,0.749,2.027
+"Pulp Fiction (1994) + Silence of the Lambs, The (1991)  ->  Raiders of the Lost Ark (1981)",0.163,0.744,2.014
+Monty Python and the Holy Grail (1974)  ->  Raiders of the Lost Ark (1981),0.191,0.744,2.013
+"Shawshank Redemption, The (1994)  ->  Silence of the Lambs, The (1991)",0.199,0.733,2.008
+"Forrest Gump (1994)  ->  Silence of the Lambs, The (1991)",0.175,0.733,2.008
