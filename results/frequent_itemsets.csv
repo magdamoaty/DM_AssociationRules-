@@ -5,13 +5,13 @@ support,itemsets,length
 0.37261146496815284,"Godfather, The (1972)",1
 0.37048832271762205,Return of the Jedi (1983) | Star Wars (1977),2
 0.36942675159235666,Raiders of the Lost Ark (1981),1
-0.3651804670912951,"Silence of the Lambs, The (1991)",1
 0.3651804670912951,Contact (1997),1
+0.3651804670912951,"Silence of the Lambs, The (1991)",1
 0.34076433121019106,Toy Story (1995),1
 0.31634819532908703,"English Patient, The (1996)",1
 0.31210191082802546,Pulp Fiction (1994),1
-0.31104033970276007,"Empire Strikes Back, The (1980)",1
 0.31104033970276007,Raiders of the Lost Ark (1981) | Star Wars (1977),2
+0.31104033970276007,"Empire Strikes Back, The (1980)",1
 0.30148619957537154,Titanic (1997),1
 0.2908704883227176,"Empire Strikes Back, The (1980) | Star Wars (1977)",2
 0.28343949044585987,Fargo (1996) | Star Wars (1977),2
@@ -24,18 +24,18 @@ support,itemsets,length
 0.267515923566879,Air Force One (1997),1
 0.2632696390658174,"Princess Bride, The (1987)",1
 0.262208067940552,Star Wars (1977) | Toy Story (1995),2
-0.2611464968152866,Scream (1996),1
 0.2611464968152866,Jerry Maguire (1996),1
+0.2611464968152866,Scream (1996),1
 0.25690021231422505,Monty Python and the Holy Grail (1974),1
-0.25477707006369427,"Rock, The (1996)",1
 0.25477707006369427,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",2
+0.25477707006369427,"Rock, The (1996)",1
 0.2537154989384289,L.A. Confidential (1997),1
 0.2494692144373673,Indiana Jones and the Last Crusade (1989),1
 0.2494692144373673,Back to the Future (1985),1
-0.24628450106157113,"Usual Suspects, The (1995)",1
 0.24628450106157113,Braveheart (1995),1
-0.24522292993630573,"Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",2
+0.24628450106157113,"Usual Suspects, The (1995)",1
 0.24522292993630573,Raiders of the Lost Ark (1981) | Return of the Jedi (1983),2
+0.24522292993630573,"Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",2
 0.24416135881104034,One Flew Over the Cuckoo's Nest (1975),1
 0.24309978768577495,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
 0.24203821656050956,Independence Day (ID4) (1996),1
@@ -45,21 +45,21 @@ support,itemsets,length
 0.23779193205944799,Amadeus (1984),1
 0.2367303609341826,Alien (1979),1
 0.2356687898089172,"Full Monty, The (1997)",1
-0.23354564755838642,"Empire Strikes Back, The (1980) | Return of the Jedi (1983) | Star Wars (1977)",3
 0.23354564755838642,Star Trek: First Contact (1996),1
-0.23248407643312102,Blade Runner (1982),1
+0.23354564755838642,"Empire Strikes Back, The (1980) | Return of the Jedi (1983) | Star Wars (1977)",3
 0.23248407643312102,Raiders of the Lost Ark (1981) | Return of the Jedi (1983) | Star Wars (1977),3
+0.23248407643312102,Blade Runner (1982),1
 0.23142250530785563,"Fargo (1996) | Godfather, The (1972)",2
 0.23036093418259024,Pulp Fiction (1994) | Star Wars (1977),2
 0.23036093418259024,"Terminator, The (1984)",1
 0.22929936305732485,Casablanca (1942),1
 0.22823779193205945,"Fugitive, The (1993) | Star Wars (1977)",2
 0.22399150743099788,Dead Man Walking (1995),1
-0.2229299363057325,When Harry Met Sally... (1989),1
 0.2229299363057325,Aliens (1986),1
+0.2229299363057325,When Harry Met Sally... (1989),1
 0.2218683651804671,"Princess Bride, The (1987) | Star Wars (1977)",2
-0.2208067940552017,Contact (1997) | Star Wars (1977),2
 0.2208067940552017,Sense and Sensibility (1995),1
+0.2208067940552017,Contact (1997) | Star Wars (1977),2
 0.2197452229299363,"Pulp Fiction (1994) | Silence of the Lambs, The (1991)",2
 0.21868365180467092,"Fugitive, The (1993) | Raiders of the Lost Ark (1981)",2
 0.21762208067940553,"Fargo (1996) | Silence of the Lambs, The (1991)",2
@@ -69,311 +69,311 @@ support,itemsets,length
 0.21231422505307856,Apollo 13 (1995),1
 0.21125265392781317,E.T. the Extra-Terrestrial (1982),1
 0.21019108280254778,"Empire Strikes Back, The (1980) | Silence of the Lambs, The (1991)",2
-0.2091295116772824,Fargo (1996) | Return of the Jedi (1983),2
 0.2091295116772824,Liar Liar (1997),1
 0.2091295116772824,Return of the Jedi (1983) | Toy Story (1995),2
-0.208067940552017,Monty Python and the Holy Grail (1974) | Star Wars (1977),2
+0.2091295116772824,Fargo (1996) | Return of the Jedi (1983),2
 0.208067940552017,Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981),2
+0.208067940552017,Monty Python and the Holy Grail (1974) | Star Wars (1977),2
 0.20488322717622082,Back to the Future (1985) | Star Wars (1977),2
 0.20488322717622082,To Kill a Mockingbird (1962),1
 0.20382165605095542,Men in Black (1997),1
-0.20276008492569003,"Raiders of the Lost Ark (1981) | Terminator, The (1984)",2
 0.20276008492569003,Alien (1979) | Star Wars (1977),2
-0.20276008492569003,Schindler's List (1993) | Star Wars (1977),2
 0.20276008492569003,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Return of the Jedi (1983)",3
-0.20169851380042464,Leaving Las Vegas (1995),1
-0.20169851380042464,"Return of the Jedi (1983) | Silence of the Lambs, The (1991)",2
+0.20276008492569003,"Raiders of the Lost Ark (1981) | Terminator, The (1984)",2
+0.20276008492569003,Schindler's List (1993) | Star Wars (1977),2
 0.20169851380042464,Star Wars (1977) | Terminator 2: Judgment Day (1991),2
-0.20063694267515925,Willy Wonka and the Chocolate Factory (1971),1
+0.20169851380042464,"Return of the Jedi (1983) | Silence of the Lambs, The (1991)",2
+0.20169851380042464,Leaving Las Vegas (1995),1
 0.20063694267515925,"Shawshank Redemption, The (1994) | Star Wars (1977)",2
+0.20063694267515925,Willy Wonka and the Chocolate Factory (1971),1
 0.20063694267515925,Back to the Future (1985) | Raiders of the Lost Ark (1981),2
-0.20063694267515925,"Princess Bride, The (1987) | Raiders of the Lost Ark (1981)",2
 0.20063694267515925,Star Wars (1977) | Twelve Monkeys (1995),2
+0.20063694267515925,"Princess Bride, The (1987) | Raiders of the Lost Ark (1981)",2
+0.19957537154989385,"Godfather, The (1972) | Return of the Jedi (1983)",2
 0.19957537154989385,"Graduate, The (1967)",1
 0.19957537154989385,Mr. Holland's Opus (1995),1
-0.19957537154989385,"Godfather, The (1972) | Return of the Jedi (1983)",2
-0.19851380042462846,2001: A Space Odyssey (1968),1
 0.19851380042462846,"Shawshank Redemption, The (1994) | Silence of the Lambs, The (1991)",2
-0.19745222929936307,Braveheart (1995) | Raiders of the Lost Ark (1981),2
-0.19745222929936307,Chasing Amy (1997),1
+0.19851380042462846,2001: A Space Odyssey (1968),1
 0.19745222929936307,Braveheart (1995) | Star Wars (1977),2
+0.19745222929936307,Braveheart (1995) | Raiders of the Lost Ark (1981),2
 0.19745222929936307,Fargo (1996) | Pulp Fiction (1994),2
-0.19639065817409768,"Empire Strikes Back, The (1980) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.19639065817409768,"Godfather, The (1972) | Silence of the Lambs, The (1991)",2
+0.19745222929936307,Chasing Amy (1997),1
 0.19639065817409768,Return of the Jedi (1983) | Star Wars (1977) | Toy Story (1995),3
+0.19639065817409768,Rear Window (1954),1
 0.19639065817409768,Psycho (1960),1
+0.19639065817409768,"Godfather, The (1972) | Silence of the Lambs, The (1991)",2
 0.19639065817409768,Dead Poets Society (1989),1
 0.19639065817409768,"Fugitive, The (1993) | Silence of the Lambs, The (1991)",2
-0.19639065817409768,Rear Window (1954),1
+0.19639065817409768,"Empire Strikes Back, The (1980) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
+0.19532908704883228,Jaws (1975),1
 0.19532908704883228,"Fugitive, The (1993) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
 0.19532908704883228,Blade Runner (1982) | Star Wars (1977),2
-0.19532908704883228,Jaws (1975),1
 0.1942675159235669,Raiders of the Lost Ark (1981) | Terminator 2: Judgment Day (1991),2
-0.1921443736730361,Fargo (1996) | Twelve Monkeys (1995),2
 0.1921443736730361,"Godfather, The (1972) | Raiders of the Lost Ark (1981)",2
-0.1921443736730361,"Wizard of Oz, The (1939)",1
-0.1921443736730361,"Star Wars (1977) | Terminator, The (1984)",2
-0.1921443736730361,"Sting, The (1973)",1
 0.1921443736730361,Fargo (1996) | Toy Story (1995),2
 0.1921443736730361,Fargo (1996) | Return of the Jedi (1983) | Star Wars (1977),3
-0.1910828025477707,Trainspotting (1996),1
+0.1921443736730361,"Sting, The (1973)",1
+0.1921443736730361,Fargo (1996) | Twelve Monkeys (1995),2
+0.1921443736730361,"Wizard of Oz, The (1939)",1
+0.1921443736730361,"Star Wars (1977) | Terminator, The (1984)",2
 0.1910828025477707,Fargo (1996) | Raiders of the Lost Ark (1981),2
 0.1910828025477707,"Return of the Jedi (1983) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
 0.1910828025477707,Monty Python and the Holy Grail (1974) | Raiders of the Lost Ark (1981),2
+0.1910828025477707,Trainspotting (1996),1
 0.19002123142250532,Forrest Gump (1994) | Star Wars (1977),2
 0.19002123142250532,Groundhog Day (1993),1
-0.18789808917197454,Forrest Gump (1994) | Raiders of the Lost Ark (1981),2
-0.18789808917197454,"Princess Bride, The (1987) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
 0.18789808917197454,Raising Arizona (1987),1
-0.18683651804670912,Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.18683651804670912,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989)",2
-0.18683651804670912,"Godfather, The (1972) | Return of the Jedi (1983) | Star Wars (1977)",3
+0.18789808917197454,"Princess Bride, The (1987) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
+0.18789808917197454,Forrest Gump (1994) | Raiders of the Lost Ark (1981),2
 0.18683651804670912,Pulp Fiction (1994) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.18683651804670912,"Schindler's List (1993) | Silence of the Lambs, The (1991)",2
+0.18683651804670912,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989)",2
 0.18683651804670912,Star Trek: First Contact (1996) | Star Wars (1977),2
-0.18577494692144372,"Raiders of the Lost Ark (1981) | Shawshank Redemption, The (1994)",2
-0.18577494692144372,It's a Wonderful Life (1946),1
+0.18683651804670912,"Godfather, The (1972) | Return of the Jedi (1983) | Star Wars (1977)",3
+0.18683651804670912,Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
+0.18683651804670912,"Schindler's List (1993) | Silence of the Lambs, The (1991)",2
 0.18577494692144372,Aliens (1986) | Star Wars (1977),2
 0.18577494692144372,Independence Day (ID4) (1996) | Star Wars (1977),2
-0.18471337579617833,"Star Wars (1977) | Usual Suspects, The (1995)",2
+0.18577494692144372,It's a Wonderful Life (1946),1
+0.18577494692144372,"Raiders of the Lost Ark (1981) | Shawshank Redemption, The (1994)",2
 0.18471337579617833,"Silence of the Lambs, The (1991) | Usual Suspects, The (1995)",2
-0.18365180467091294,Raiders of the Lost Ark (1981) | Toy Story (1995),2
+0.18471337579617833,"Star Wars (1977) | Usual Suspects, The (1995)",2
 0.18365180467091294,Jerry Maguire (1996) | Star Wars (1977),2
-0.18259023354564755,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989) | Star Wars (1977)",3
+0.18365180467091294,Raiders of the Lost Ark (1981) | Toy Story (1995),2
 0.18259023354564755,"Empire Strikes Back, The (1980) | Princess Bride, The (1987)",2
-0.18152866242038215,"Empire Strikes Back, The (1980) | Fugitive, The (1993)",2
-0.18152866242038215,"Rock, The (1996) | Star Wars (1977)",2
+0.18259023354564755,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989) | Star Wars (1977)",3
 0.18152866242038215,Blade Runner (1982) | Raiders of the Lost Ark (1981),2
-0.18046709129511676,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983),2
+0.18152866242038215,"Rock, The (1996) | Star Wars (1977)",2
+0.18152866242038215,"Empire Strikes Back, The (1980) | Fugitive, The (1993)",2
 0.18046709129511676,"Empire Strikes Back, The (1980) | Pulp Fiction (1994)",2
-0.18046709129511676,"Raiders of the Lost Ark (1981) | Star Wars (1977) | Terminator, The (1984)",3
 0.18046709129511676,"Alien (1979) | Silence of the Lambs, The (1991)",2
+0.18046709129511676,"Raiders of the Lost Ark (1981) | Star Wars (1977) | Terminator, The (1984)",3
+0.18046709129511676,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983),2
 0.18046709129511676,Raiders of the Lost Ark (1981) | Schindler's List (1993),2
 0.18046709129511676,"Fugitive, The (1993) | Pulp Fiction (1994)",2
 0.17940552016985137,"Pulp Fiction (1994) | Usual Suspects, The (1995)",2
 0.17940552016985137,Braveheart (1995) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
 0.17834394904458598,"Godfather, The (1972) | Pulp Fiction (1994)",2
-0.17834394904458598,"Boot, Das (1981)",1
+0.17834394904458598,"Blues Brothers, The (1980)",1
 0.17834394904458598,"Back to the Future (1985) | Empire Strikes Back, The (1980)",2
 0.17834394904458598,Back to the Future (1985) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.17834394904458598,"Blues Brothers, The (1980)",1
-0.17728237791932058,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Star Wars (1977)",3
-0.17728237791932058,"One Flew Over the Cuckoo's Nest (1975) | Silence of the Lambs, The (1991)",2
-0.17728237791932058,Seven (Se7en) (1995),1
-0.17728237791932058,Dances with Wolves (1990),1
-0.17728237791932058,Contact (1997) | Return of the Jedi (1983),2
+0.17834394904458598,"Boot, Das (1981)",1
 0.17728237791932058,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",3
-0.17728237791932058,"Fugitive, The (1993) | Return of the Jedi (1983)",2
-0.17728237791932058,"Empire Strikes Back, The (1980) | Fugitive, The (1993) | Star Wars (1977)",3
-0.17728237791932058,"Godfather: Part II, The (1974)",1
-0.17728237791932058,Apocalypse Now (1979),1
-0.17728237791932058,Alien (1979) | Raiders of the Lost Ark (1981),2
 0.17728237791932058,Amadeus (1984) | Star Wars (1977),2
-0.17728237791932058,Aliens (1986) | Raiders of the Lost Ark (1981),2
+0.17728237791932058,Alien (1979) | Raiders of the Lost Ark (1981),2
+0.17728237791932058,"Godfather: Part II, The (1974)",1
+0.17728237791932058,Contact (1997) | Return of the Jedi (1983),2
+0.17728237791932058,Dances with Wolves (1990),1
 0.17728237791932058,Die Hard (1988),1
-0.1762208067940552,"Monty Python and the Holy Grail (1974) | Silence of the Lambs, The (1991)",2
+0.17728237791932058,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Star Wars (1977)",3
+0.17728237791932058,Apocalypse Now (1979),1
+0.17728237791932058,"Fugitive, The (1993) | Return of the Jedi (1983)",2
+0.17728237791932058,Seven (Se7en) (1995),1
+0.17728237791932058,Aliens (1986) | Raiders of the Lost Ark (1981),2
+0.17728237791932058,"One Flew Over the Cuckoo's Nest (1975) | Silence of the Lambs, The (1991)",2
+0.17728237791932058,"Empire Strikes Back, The (1980) | Fugitive, The (1993) | Star Wars (1977)",3
 0.1762208067940552,"Fargo (1996) | Godfather, The (1972) | Star Wars (1977)",3
-0.1751592356687898,"Forrest Gump (1994) | Silence of the Lambs, The (1991)",2
+0.1762208067940552,"Monty Python and the Holy Grail (1974) | Silence of the Lambs, The (1991)",2
 0.1751592356687898,Raiders of the Lost Ark (1981) | Star Wars (1977) | Terminator 2: Judgment Day (1991),3
-0.1740976645435244,"Princess Bride, The (1987) | Silence of the Lambs, The (1991)",2
-0.1740976645435244,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983) | Star Wars (1977),3
+0.1751592356687898,"Forrest Gump (1994) | Silence of the Lambs, The (1991)",2
 0.1740976645435244,GoodFellas (1990),1
+0.1740976645435244,Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983) | Star Wars (1977),3
 0.1740976645435244,Monty Python and the Holy Grail (1974) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.1740976645435244,"Empire Strikes Back, The (1980) | Terminator 2: Judgment Day (1991)",2
+0.1740976645435244,"Princess Bride, The (1987) | Silence of the Lambs, The (1991)",2
 0.1740976645435244,Good Will Hunting (1997),1
-0.173036093418259,"Silence of the Lambs, The (1991) | Toy Story (1995)",2
+0.1740976645435244,"Empire Strikes Back, The (1980) | Terminator 2: Judgment Day (1991)",2
 0.173036093418259,"Princess Bride, The (1987) | Return of the Jedi (1983)",2
+0.173036093418259,"Silence of the Lambs, The (1991) | Toy Story (1995)",2
 0.173036093418259,"Aliens (1986) | Silence of the Lambs, The (1991)",2
-0.17197452229299362,"Back to the Future (1985) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
-0.17197452229299362,"Empire Strikes Back, The (1980) | Pulp Fiction (1994) | Star Wars (1977)",3
-0.17197452229299362,Casablanca (1942) | Star Wars (1977),2
 0.17197452229299362,E.T. the Extra-Terrestrial (1982) | Star Wars (1977),2
-0.17197452229299362,One Flew Over the Cuckoo's Nest (1975) | Star Wars (1977),2
 0.17197452229299362,Citizen Kane (1941),1
-0.17197452229299362,Jurassic Park (1993),1
-0.17197452229299362,Vertigo (1958),1
 0.17197452229299362,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981)",3
+0.17197452229299362,Vertigo (1958),1
+0.17197452229299362,One Flew Over the Cuckoo's Nest (1975) | Star Wars (1977),2
+0.17197452229299362,"Back to the Future (1985) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
 0.17197452229299362,"Fargo (1996) | Usual Suspects, The (1995)",2
-0.17091295116772823,"Fish Called Wanda, A (1988)",1
+0.17197452229299362,Casablanca (1942) | Star Wars (1977),2
+0.17197452229299362,Jurassic Park (1993),1
+0.17197452229299362,"Empire Strikes Back, The (1980) | Pulp Fiction (1994) | Star Wars (1977)",3
 0.17091295116772823,"Fugitive, The (1993) | Return of the Jedi (1983) | Star Wars (1977)",3
+0.17091295116772823,"Fish Called Wanda, A (1988)",1
 0.17091295116772823,"Terminator 2: Judgment Day (1991) | Terminator, The (1984)",2
-0.16985138004246284,Amadeus (1984) | Raiders of the Lost Ark (1981),2
-0.16985138004246284,"Clockwork Orange, A (1971)",1
-0.16985138004246284,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974)",2
-0.16985138004246284,Men in Black (1997) | Star Wars (1977),2
 0.16985138004246284,"Empire Strikes Back, The (1980) | Terminator, The (1984)",2
+0.16985138004246284,Amadeus (1984) | Raiders of the Lost Ark (1981),2
+0.16985138004246284,Men in Black (1997) | Star Wars (1977),2
+0.16985138004246284,"Clockwork Orange, A (1971)",1
 0.16985138004246284,"Schindler's List (1993) | Shawshank Redemption, The (1994)",2
+0.16985138004246284,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974)",2
 0.16985138004246284,"Princess Bride, The (1987) | Return of the Jedi (1983) | Star Wars (1977)",3
+0.16878980891719744,One Flew Over the Cuckoo's Nest (1975) | Raiders of the Lost Ark (1981),2
 0.16878980891719744,"Braveheart (1995) | Empire Strikes Back, The (1980)",2
 0.16878980891719744,Four Weddings and a Funeral (1994),1
-0.16878980891719744,One Flew Over the Cuckoo's Nest (1975) | Raiders of the Lost Ark (1981),2
-0.16772823779193205,"Pulp Fiction (1994) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
 0.16772823779193205,"Raiders of the Lost Ark (1981) | Return of the Jedi (1983) | Silence of the Lambs, The (1991)",3
+0.16772823779193205,"Pulp Fiction (1994) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
+0.16772823779193205,Forrest Gump (1994) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
 0.16772823779193205,Fargo (1996) | Jerry Maguire (1996),2
 0.16772823779193205,"Fargo (1996) | Shawshank Redemption, The (1994)",2
-0.16772823779193205,Forrest Gump (1994) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
 0.16772823779193205,"Empire Strikes Back, The (1980) | Star Wars (1977) | Terminator 2: Judgment Day (1991)",3
 0.16772823779193205,Back to the Future (1985) | Return of the Jedi (1983),2
-0.16666666666666666,"Amadeus (1984) | Silence of the Lambs, The (1991)",2
-0.16666666666666666,"Raiders of the Lost Ark (1981) | Usual Suspects, The (1995)",2
-0.16666666666666666,"Back to the Future (1985) | Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",3
-0.16666666666666666,"Empire Strikes Back, The (1980) | Return of the Jedi (1983) | Silence of the Lambs, The (1991)",3
-0.16666666666666666,"Godfather, The (1972) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
 0.16666666666666666,Fargo (1996) | Schindler's List (1993),2
-0.16560509554140126,Pulp Fiction (1994) | Return of the Jedi (1983),2
-0.16560509554140126,Alien (1979) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.16560509554140126,Star Wars (1977) | When Harry Met Sally... (1989),2
-0.16560509554140126,Contact (1997) | Return of the Jedi (1983) | Star Wars (1977),3
+0.16666666666666666,"Back to the Future (1985) | Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",3
+0.16666666666666666,"Raiders of the Lost Ark (1981) | Usual Suspects, The (1995)",2
+0.16666666666666666,"Godfather, The (1972) | Raiders of the Lost Ark (1981) | Star Wars (1977)",3
+0.16666666666666666,"Amadeus (1984) | Silence of the Lambs, The (1991)",2
+0.16666666666666666,"Empire Strikes Back, The (1980) | Return of the Jedi (1983) | Silence of the Lambs, The (1991)",3
 0.16560509554140126,"Monty Python and the Holy Grail (1974) | Princess Bride, The (1987)",2
-0.16560509554140126,"Back to the Future (1985) | Silence of the Lambs, The (1991)",2
-0.16560509554140126,Monty Python and the Holy Grail (1974) | Return of the Jedi (1983),2
-0.16560509554140126,Apollo 13 (1995) | Star Wars (1977),2
-0.16560509554140126,"Braveheart (1995) | Silence of the Lambs, The (1991)",2
 0.16560509554140126,"Godfather, The (1972) | Shawshank Redemption, The (1994)",2
+0.16560509554140126,"Back to the Future (1985) | Silence of the Lambs, The (1991)",2
+0.16560509554140126,"Braveheart (1995) | Silence of the Lambs, The (1991)",2
+0.16560509554140126,Apollo 13 (1995) | Star Wars (1977),2
+0.16560509554140126,Star Wars (1977) | When Harry Met Sally... (1989),2
+0.16560509554140126,Alien (1979) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
+0.16560509554140126,Pulp Fiction (1994) | Return of the Jedi (1983),2
+0.16560509554140126,Contact (1997) | Return of the Jedi (1983) | Star Wars (1977),3
+0.16560509554140126,Monty Python and the Holy Grail (1974) | Return of the Jedi (1983),2
 0.16560509554140126,"Pulp Fiction (1994) | Shawshank Redemption, The (1994)",2
-0.16454352441613587,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Raiders of the Lost Ark (1981)",3
-0.16454352441613587,Fargo (1996) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.16454352441613587,"Empire Strikes Back, The (1980) | Toy Story (1995)",2
+0.16454352441613587,Babe (1995),1
 0.16454352441613587,"Godfather, The (1972) | Toy Story (1995)",2
+0.16454352441613587,Apollo 13 (1995) | Raiders of the Lost Ark (1981),2
+0.16454352441613587,"Silence of the Lambs, The (1991) | Terminator, The (1984)",2
+0.16454352441613587,"Casablanca (1942) | Silence of the Lambs, The (1991)",2
 0.16454352441613587,Raiders of the Lost Ark (1981) | Star Wars (1977) | Toy Story (1995),3
 0.16454352441613587,"Fargo (1996) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.16454352441613587,Babe (1995),1
-0.16454352441613587,Apollo 13 (1995) | Raiders of the Lost Ark (1981),2
-0.16454352441613587,"Casablanca (1942) | Silence of the Lambs, The (1991)",2
-0.16454352441613587,"Silence of the Lambs, The (1991) | Terminator, The (1984)",2
+0.16454352441613587,Fargo (1996) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
 0.16454352441613587,Ransom (1996),1
+0.16454352441613587,"Empire Strikes Back, The (1980) | Toy Story (1995)",2
+0.16454352441613587,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Raiders of the Lost Ark (1981)",3
+0.16348195329087048,"Princess Bride, The (1987) | Pulp Fiction (1994)",2
 0.16348195329087048,"Return of the Jedi (1983) | Shawshank Redemption, The (1994)",2
 0.16348195329087048,"Empire Strikes Back, The (1980) | Fugitive, The (1993) | Raiders of the Lost Ark (1981)",3
 0.16348195329087048,"Pulp Fiction (1994) | Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",3
-0.16348195329087048,"Princess Bride, The (1987) | Pulp Fiction (1994)",2
-0.16348195329087048,"Birdcage, The (1996)",1
-0.16348195329087048,"Alien (1979) | Empire Strikes Back, The (1980)",2
 0.16348195329087048,"Blade Runner (1982) | Silence of the Lambs, The (1991)",2
-0.16348195329087048,Stand by Me (1986),1
+0.16348195329087048,"Alien (1979) | Empire Strikes Back, The (1980)",2
 0.16348195329087048,Blade Runner (1982) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.16348195329087048,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),1
+0.16348195329087048,Stand by Me (1986),1
 0.16348195329087048,North by Northwest (1959),1
-0.1624203821656051,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Terminator, The (1984)",3
-0.1624203821656051,"Fugitive, The (1993) | Terminator 2: Judgment Day (1991)",2
+0.16348195329087048,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),1
+0.16348195329087048,"Birdcage, The (1996)",1
 0.1624203821656051,Braveheart (1995) | Return of the Jedi (1983),2
-0.1624203821656051,"Empire Strikes Back, The (1980) | Shawshank Redemption, The (1994)",2
-0.1624203821656051,"Fugitive, The (1993) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.1624203821656051,"Return of the Jedi (1983) | Rock, The (1996)",2
+0.1624203821656051,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Terminator, The (1984)",3
 0.1624203821656051,E.T. the Extra-Terrestrial (1982) | Raiders of the Lost Ark (1981),2
-0.1613588110403397,Alien (1979) | Aliens (1986),2
-0.1613588110403397,Return of the Jedi (1983) | Star Trek: First Contact (1996),2
-0.1613588110403397,"Braveheart (1995) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
-0.1613588110403397,"Empire Strikes Back, The (1980) | Star Wars (1977) | Terminator, The (1984)",3
-0.1613588110403397,"Blade Runner (1982) | Empire Strikes Back, The (1980)",2
-0.1613588110403397,Monty Python and the Holy Grail (1974) | Pulp Fiction (1994),2
-0.1613588110403397,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974) | Star Wars (1977)",3
-0.1613588110403397,Back to the Future (1985) | Return of the Jedi (1983) | Star Wars (1977),3
-0.1613588110403397,Butch Cassidy and the Sundance Kid (1969),1
-0.1613588110403397,Independence Day (ID4) (1996) | Return of the Jedi (1983),2
+0.1624203821656051,"Empire Strikes Back, The (1980) | Shawshank Redemption, The (1994)",2
+0.1624203821656051,"Return of the Jedi (1983) | Rock, The (1996)",2
+0.1624203821656051,"Fugitive, The (1993) | Terminator 2: Judgment Day (1991)",2
+0.1624203821656051,"Fugitive, The (1993) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
 0.1613588110403397,Mission: Impossible (1996),1
 0.1613588110403397,M*A*S*H (1970),1
-0.1602972399150743,"Godfather, The (1972) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.1602972399150743,Pulp Fiction (1994) | Terminator 2: Judgment Day (1991),2
-0.1602972399150743,Dead Poets Society (1989) | Star Wars (1977),2
+0.1613588110403397,Alien (1979) | Aliens (1986),2
+0.1613588110403397,"Blade Runner (1982) | Empire Strikes Back, The (1980)",2
+0.1613588110403397,Return of the Jedi (1983) | Star Trek: First Contact (1996),2
+0.1613588110403397,"Empire Strikes Back, The (1980) | Star Wars (1977) | Terminator, The (1984)",3
+0.1613588110403397,Back to the Future (1985) | Return of the Jedi (1983) | Star Wars (1977),3
+0.1613588110403397,Independence Day (ID4) (1996) | Return of the Jedi (1983),2
+0.1613588110403397,"Braveheart (1995) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
+0.1613588110403397,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974) | Star Wars (1977)",3
+0.1613588110403397,Monty Python and the Holy Grail (1974) | Pulp Fiction (1994),2
+0.1613588110403397,Butch Cassidy and the Sundance Kid (1969),1
 0.1602972399150743,"Hunt for Red October, The (1990)",1
 0.1602972399150743,Star Trek: The Wrath of Khan (1982),1
-0.1602972399150743,Pulp Fiction (1994) | Return of the Jedi (1983) | Star Wars (1977),3
-0.1602972399150743,Aliens (1986) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
-0.1602972399150743,Back to the Future (1985) | Indiana Jones and the Last Crusade (1989),2
 0.1602972399150743,"Braveheart (1995) | Fugitive, The (1993)",2
+0.1602972399150743,Back to the Future (1985) | Indiana Jones and the Last Crusade (1989),2
 0.1602972399150743,"Raiders of the Lost Ark (1981) | Shawshank Redemption, The (1994) | Star Wars (1977)",3
+0.1602972399150743,Aliens (1986) | Raiders of the Lost Ark (1981) | Star Wars (1977),3
+0.1602972399150743,Dead Poets Society (1989) | Star Wars (1977),2
+0.1602972399150743,Pulp Fiction (1994) | Return of the Jedi (1983) | Star Wars (1977),3
+0.1602972399150743,Pulp Fiction (1994) | Terminator 2: Judgment Day (1991),2
+0.1602972399150743,"Godfather, The (1972) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
 0.1592356687898089,Monty Python and the Holy Grail (1974) | Return of the Jedi (1983) | Star Wars (1977),3
 0.1592356687898089,Raiders of the Lost Ark (1981) | When Harry Met Sally... (1989),2
 0.1592356687898089,Star Wars (1977) | Titanic (1997),2
-0.15817409766454352,"Alien (1979) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.15817409766454352,Jaws (1975) | Star Wars (1977),2
-0.15817409766454352,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983)",3
-0.15817409766454352,"Silence of the Lambs, The (1991) | When Harry Met Sally... (1989)",2
-0.15817409766454352,"Silence of the Lambs, The (1991) | Twelve Monkeys (1995)",2
-0.15817409766454352,"Empire Strikes Back, The (1980) | Godfather, The (1972)",2
-0.15817409766454352,Conspiracy Theory (1997),1
-0.15817409766454352,"Empire Strikes Back, The (1980) | Pulp Fiction (1994) | Raiders of the Lost Ark (1981)",3
 0.15817409766454352,Return of the Jedi (1983) | Twelve Monkeys (1995),2
+0.15817409766454352,"Empire Strikes Back, The (1980) | Godfather, The (1972)",2
+0.15817409766454352,"Silence of the Lambs, The (1991) | When Harry Met Sally... (1989)",2
 0.15817409766454352,"English Patient, The (1996) | Fargo (1996)",2
-0.15711252653927812,"Fugitive, The (1993) | Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",3
-0.15711252653927812,Pulp Fiction (1994) | Twelve Monkeys (1995),2
-0.15711252653927812,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Terminator 2: Judgment Day (1991)",3
-0.15711252653927812,"Alien (1979) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
-0.15711252653927812,"Truth About Cats & Dogs, The (1996)",1
-0.15711252653927812,Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981) | Return of the Jedi (1983),3
-0.15711252653927812,"Back to the Future (1985) | Fugitive, The (1993)",2
-0.15711252653927812,"Fugitive, The (1993) | Shawshank Redemption, The (1994)",2
-0.15711252653927812,"Shawshank Redemption, The (1994) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
+0.15817409766454352,"Alien (1979) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
+0.15817409766454352,Conspiracy Theory (1997),1
+0.15817409766454352,"Empire Strikes Back, The (1980) | Indiana Jones and the Last Crusade (1989) | Return of the Jedi (1983)",3
+0.15817409766454352,"Empire Strikes Back, The (1980) | Pulp Fiction (1994) | Raiders of the Lost Ark (1981)",3
+0.15817409766454352,Jaws (1975) | Star Wars (1977),2
+0.15817409766454352,"Silence of the Lambs, The (1991) | Twelve Monkeys (1995)",2
 0.15711252653927812,"Fugitive, The (1993) | Indiana Jones and the Last Crusade (1989)",2
+0.15711252653927812,"Back to the Future (1985) | Fugitive, The (1993)",2
+0.15711252653927812,"Alien (1979) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
 0.15711252653927812,"Aliens (1986) | Empire Strikes Back, The (1980)",2
+0.15711252653927812,"Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981) | Terminator 2: Judgment Day (1991)",3
+0.15711252653927812,"Fugitive, The (1993) | Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991)",3
+0.15711252653927812,"Truth About Cats & Dogs, The (1996)",1
+0.15711252653927812,"Fugitive, The (1993) | Shawshank Redemption, The (1994)",2
+0.15711252653927812,Indiana Jones and the Last Crusade (1989) | Raiders of the Lost Ark (1981) | Return of the Jedi (1983),3
+0.15711252653927812,Pulp Fiction (1994) | Twelve Monkeys (1995),2
+0.15711252653927812,"Shawshank Redemption, The (1994) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
 0.15605095541401273,Pulp Fiction (1994) | Schindler's List (1993),2
 0.15605095541401273,"Empire Strikes Back, The (1980) | Fargo (1996)",2
-0.15605095541401273,"Silence of the Lambs, The (1991) | Terminator 2: Judgment Day (1991)",2
 0.15605095541401273,Return of the Jedi (1983) | Terminator 2: Judgment Day (1991),2
+0.15605095541401273,"Silence of the Lambs, The (1991) | Terminator 2: Judgment Day (1991)",2
 0.15605095541401273,"Raiders of the Lost Ark (1981) | Terminator 2: Judgment Day (1991) | Terminator, The (1984)",3
 0.15605095541401273,"Empire Strikes Back, The (1980) | Star Wars (1977) | Toy Story (1995)",3
-0.15498938428874734,"Empire Strikes Back, The (1980) | Forrest Gump (1994)",2
-0.15498938428874734,Casablanca (1942) | Raiders of the Lost Ark (1981),2
+0.15498938428874734,Taxi Driver (1976),1
+0.15498938428874734,"Jaws (1975) | Silence of the Lambs, The (1991)",2
+0.15498938428874734,2001: A Space Odyssey (1968) | Star Wars (1977),2
+0.15498938428874734,Return of the Jedi (1983) | Star Trek: First Contact (1996) | Star Wars (1977),3
 0.15498938428874734,"Return of the Jedi (1983) | Shawshank Redemption, The (1994) | Star Wars (1977)",3
+0.15498938428874734,Gandhi (1982),1
+0.15498938428874734,Alien (1979) | Blade Runner (1982),2
+0.15498938428874734,Dead Man Walking (1995) | Fargo (1996),2
+0.15498938428874734,"Star Wars (1977) | Wizard of Oz, The (1939)",2
+0.15498938428874734,Groundhog Day (1993) | Star Wars (1977),2
 0.15498938428874734,Contact (1997) | Fargo (1996),2
 0.15498938428874734,"Godfather, The (1972) | Godfather: Part II, The (1974)",2
-0.15498938428874734,Taxi Driver (1976),1
-0.15498938428874734,Alien (1979) | Blade Runner (1982),2
-0.15498938428874734,"Jaws (1975) | Silence of the Lambs, The (1991)",2
+0.15498938428874734,Casablanca (1942) | Raiders of the Lost Ark (1981),2
 0.15498938428874734,"Game, The (1997)",1
-0.15498938428874734,Groundhog Day (1993) | Star Wars (1977),2
-0.15498938428874734,2001: A Space Odyssey (1968) | Star Wars (1977),2
-0.15498938428874734,Gandhi (1982),1
-0.15498938428874734,Dead Man Walking (1995) | Fargo (1996),2
-0.15498938428874734,Return of the Jedi (1983) | Star Trek: First Contact (1996) | Star Wars (1977),3
-0.15498938428874734,"Star Wars (1977) | Wizard of Oz, The (1939)",2
-0.15392781316348195,"E.T. the Extra-Terrestrial (1982) | Silence of the Lambs, The (1991)",2
-0.15392781316348195,Raiders of the Lost Ark (1981) | Schindler's List (1993) | Star Wars (1977),3
+0.15498938428874734,"Empire Strikes Back, The (1980) | Forrest Gump (1994)",2
+0.15392781316348195,Lawrence of Arabia (1962),1
+0.15392781316348195,"Blade Runner (1982) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
+0.15392781316348195,"Indiana Jones and the Last Crusade (1989) | Silence of the Lambs, The (1991)",2
 0.15392781316348195,Raiders of the Lost Ark (1981) | Twelve Monkeys (1995),2
 0.15392781316348195,"Empire Strikes Back, The (1980) | Shawshank Redemption, The (1994) | Star Wars (1977)",3
-0.15392781316348195,"Blade Runner (1982) | Empire Strikes Back, The (1980) | Star Wars (1977)",3
+0.15392781316348195,"E.T. the Extra-Terrestrial (1982) | Silence of the Lambs, The (1991)",2
 0.15392781316348195,"Fugitive, The (1993) | Raiders of the Lost Ark (1981) | Return of the Jedi (1983)",3
-0.15392781316348195,Lawrence of Arabia (1962),1
-0.15392781316348195,"Indiana Jones and the Last Crusade (1989) | Silence of the Lambs, The (1991)",2
-0.15286624203821655,Star Wars (1977) | Willy Wonka and the Chocolate Factory (1971),2
+0.15392781316348195,Raiders of the Lost Ark (1981) | Schindler's List (1993) | Star Wars (1977),3
 0.15286624203821655,Dead Poets Society (1989) | Raiders of the Lost Ark (1981),2
-0.15286624203821655,Braveheart (1995) | Return of the Jedi (1983) | Star Wars (1977),3
-0.15286624203821655,Blade Runner (1982) | Pulp Fiction (1994),2
-0.15286624203821655,"Godfather, The (1972) | One Flew Over the Cuckoo's Nest (1975)",2
-0.15286624203821655,"Fargo (1996) | Fugitive, The (1993)",2
-0.15286624203821655,"Godfather, The (1972) | Schindler's List (1993)",2
-0.15286624203821655,Return of the Jedi (1983) | Star Wars (1977) | Terminator 2: Judgment Day (1991),3
-0.15286624203821655,"Shawshank Redemption, The (1994) | Usual Suspects, The (1995)",2
-0.15286624203821655,Independence Day (ID4) (1996) | Return of the Jedi (1983) | Star Wars (1977),3
-0.15286624203821655,Aladdin (1992),1
 0.15286624203821655,Lone Star (1996),1
+0.15286624203821655,Return of the Jedi (1983) | Star Wars (1977) | Terminator 2: Judgment Day (1991),3
+0.15286624203821655,"Godfather, The (1972) | One Flew Over the Cuckoo's Nest (1975)",2
 0.15286624203821655,"Princess Bride, The (1987) | Silence of the Lambs, The (1991) | Star Wars (1977)",3
-0.15180467091295116,Braveheart (1995) | Forrest Gump (1994),2
-0.15180467091295116,"Fugitive, The (1993) | Princess Bride, The (1987)",2
-0.15180467091295116,Fargo (1996) | Star Wars (1977) | Toy Story (1995),3
-0.15180467091295116,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974) | Raiders of the Lost Ark (1981)",3
-0.15180467091295116,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Return of the Jedi (1983)",3
-0.15180467091295116,Alien (1979) | Return of the Jedi (1983),2
-0.15180467091295116,"Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991) | Terminator, The (1984)",3
-0.15180467091295116,"Empire Strikes Back, The (1980) | Forrest Gump (1994) | Star Wars (1977)",3
-0.15180467091295116,Speed (1994),1
-0.15180467091295116,"Godfather, The (1972) | Usual Suspects, The (1995)",2
-0.15180467091295116,"Psycho (1960) | Silence of the Lambs, The (1991)",2
-0.15180467091295116,"Braveheart (1995) | Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",3
+0.15286624203821655,Braveheart (1995) | Return of the Jedi (1983) | Star Wars (1977),3
+0.15286624203821655,"Godfather, The (1972) | Schindler's List (1993)",2
+0.15286624203821655,"Fargo (1996) | Fugitive, The (1993)",2
+0.15286624203821655,Aladdin (1992),1
+0.15286624203821655,Star Wars (1977) | Willy Wonka and the Chocolate Factory (1971),2
+0.15286624203821655,Blade Runner (1982) | Pulp Fiction (1994),2
+0.15286624203821655,Independence Day (ID4) (1996) | Return of the Jedi (1983) | Star Wars (1977),3
+0.15286624203821655,"Shawshank Redemption, The (1994) | Usual Suspects, The (1995)",2
 0.15180467091295116,Die Hard (1988) | Raiders of the Lost Ark (1981),2
-0.15180467091295116,"Empire Strikes Back, The (1980) | Godfather, The (1972) | Star Wars (1977)",3
-0.15180467091295116,Forrest Gump (1994) | Return of the Jedi (1983),2
-0.15180467091295116,"Fugitive, The (1993) | Godfather, The (1972)",2
+0.15180467091295116,Speed (1994),1
+0.15180467091295116,"Braveheart (1995) | Empire Strikes Back, The (1980) | Raiders of the Lost Ark (1981)",3
 0.15180467091295116,"Empire Strikes Back, The (1980) | Schindler's List (1993)",2
+0.15180467091295116,"Fugitive, The (1993) | Princess Bride, The (1987)",2
+0.15180467091295116,"Empire Strikes Back, The (1980) | Princess Bride, The (1987) | Return of the Jedi (1983)",3
+0.15180467091295116,"Fugitive, The (1993) | Godfather, The (1972)",2
+0.15180467091295116,Alien (1979) | Return of the Jedi (1983),2
+0.15180467091295116,"Godfather, The (1972) | Usual Suspects, The (1995)",2
+0.15180467091295116,"Empire Strikes Back, The (1980) | Monty Python and the Holy Grail (1974) | Raiders of the Lost Ark (1981)",3
+0.15180467091295116,Braveheart (1995) | Forrest Gump (1994),2
+0.15180467091295116,Forrest Gump (1994) | Return of the Jedi (1983),2
+0.15180467091295116,"Empire Strikes Back, The (1980) | Godfather, The (1972) | Star Wars (1977)",3
+0.15180467091295116,"Raiders of the Lost Ark (1981) | Silence of the Lambs, The (1991) | Terminator, The (1984)",3
+0.15180467091295116,"Psycho (1960) | Silence of the Lambs, The (1991)",2
+0.15180467091295116,Fargo (1996) | Star Wars (1977) | Toy Story (1995),3
+0.15180467091295116,"Empire Strikes Back, The (1980) | Forrest Gump (1994) | Star Wars (1977)",3
 0.15180467091295116,Fargo (1996) | Leaving Las Vegas (1995),2
-0.15074309978768577,"Return of the Jedi (1983) | Terminator, The (1984)",2
-0.15074309978768577,Die Hard (1988) | Star Wars (1977),2
-0.15074309978768577,Alien (1979) | Return of the Jedi (1983) | Star Wars (1977),3
-0.15074309978768577,"Star Wars (1977) | Sting, The (1973)",2
-0.15074309978768577,Jaws (1975) | Raiders of the Lost Ark (1981),2
+0.15074309978768577,"Return of the Jedi (1983) | Rock, The (1996) | Star Wars (1977)",3
 0.15074309978768577,"Princess Bride, The (1987) | Raiders of the Lost Ark (1981) | Return of the Jedi (1983)",3
-0.15074309978768577,"English Patient, The (1996) | Star Wars (1977)",2
-0.15074309978768577,Sense and Sensibility (1995) | Star Wars (1977),2
 0.15074309978768577,"Fugitive, The (1993) | Schindler's List (1993)",2
 0.15074309978768577,Fargo (1996) | Pulp Fiction (1994) | Star Wars (1977),3
-0.15074309978768577,"Return of the Jedi (1983) | Rock, The (1996) | Star Wars (1977)",3
+0.15074309978768577,Alien (1979) | Return of the Jedi (1983) | Star Wars (1977),3
+0.15074309978768577,"English Patient, The (1996) | Star Wars (1977)",2
+0.15074309978768577,"Return of the Jedi (1983) | Terminator, The (1984)",2
+0.15074309978768577,Sense and Sensibility (1995) | Star Wars (1977),2
+0.15074309978768577,Die Hard (1988) | Star Wars (1977),2
+0.15074309978768577,"Star Wars (1977) | Sting, The (1973)",2
+0.15074309978768577,Jaws (1975) | Raiders of the Lost Ark (1981),2

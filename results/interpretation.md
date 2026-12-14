@@ -11,7 +11,7 @@
 **Raiders of the Lost Ark (1981) + Terminator 2: Judgment Day (1991)  ->  Terminator, The (1984)**
 
 - Support 15.6%: this share of users liked all of these movies.
-- Confidence 80%: of users who liked the left side, this share also liked the right side.
+- Confidence 80%: of users who liked the left side, this share also liked the right-side movie.
 - Lift 3.49: these users are 3.5 times more likely to like the right-side movie than a random user.
 
 ## Main findings
